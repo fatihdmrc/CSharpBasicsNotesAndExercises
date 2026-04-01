@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Çarpım Tablosu", "Çarpım Tablosu\Çarpım Tablosu.csproj", "{81613CF0-AEE3-4CB1-BF0B-02ECE5A60262}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{81613CF0-AEE3-4CB1-BF0B-02ECE5A60262}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{81613CF0-AEE3-4CB1-BF0B-02ECE5A60262}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{81613CF0-AEE3-4CB1-BF0B-02ECE5A60262}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{81613CF0-AEE3-4CB1-BF0B-02ECE5A60262}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {091502FE-86AC-4381-8242-F5F36B1F9B68}
+	EndGlobalSection
+EndGlobal

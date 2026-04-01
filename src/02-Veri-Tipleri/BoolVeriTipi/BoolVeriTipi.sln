@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.4.33110.190
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BoolVeriTipi", "BoolVeriTipi\BoolVeriTipi.csproj", "{0E8FF230-6154-4FCC-A3B8-24316DF29D78}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0E8FF230-6154-4FCC-A3B8-24316DF29D78}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E8FF230-6154-4FCC-A3B8-24316DF29D78}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E8FF230-6154-4FCC-A3B8-24316DF29D78}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E8FF230-6154-4FCC-A3B8-24316DF29D78}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3FB63F93-4614-413E-B6C6-51AB7615A735}
+	EndGlobalSection
+EndGlobal
